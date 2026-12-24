@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>Joyeux Noël 2026 – SOCOOCA PK (v2)</title>
+<style>
+  @font-face { font-family: 'IS'; src: url('../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2'); font-weight: 400 700; }
+  @font-face { font-family: 'FR'; src: url('../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'FR'; font-style: italic; src: url('../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2'); font-weight: 100 900; }
+  :root { --f9: #061a0d; --f8: #0c3320; --f7: #124a2e; --amber: #f1b24a; --amber2: #ffd98a; --oil: #d6401f; --cream: #f4ecda; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 2000px; height: 2000px; }
+  body { position: relative; overflow: hidden; color: var(--cream); font-family: 'IS', sans-serif;
+    background: radial-gradient(60% 45% at 50% 42%, #14573a 0%, rgba(20,87,58,0) 70%), radial-gradient(50% 40% at 100% 100%, rgba(214,64,31,.35), transparent 70%), radial-gradient(40% 30% at 0% 0%, rgba(241,178,74,.18), transparent 70%), var(--f9); }
+  body::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .1; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .abs { position: absolute; }
+
+  .top { left: 0; right: 0; top: 96px; display: flex; flex-direction: column; align-items: center; gap: 18px; z-index: 5; }
+  .top img { width: 118px; height: 118px; border-radius: 50%; background: #fff; padding: 5px; box-shadow: 0 0 0 3px rgba(241,178,74,.5), 0 20px 40px -10px rgba(0,0,0,.6); }
+  .top span { font-size: 26px; font-weight: 600; letter-spacing: .38em; text-transform: uppercase; color: var(--amber); }
+
+  .arch { left: 640px; top: 340px; width: 720px; height: 1080px; border-radius: 360px 360px 28px 28px; overflow: hidden; box-shadow: 0 0 0 3px rgba(241,178,74,.55), 0 0 0 22px rgba(241,178,74,.08), 0 80px 120px -30px rgba(0,0,0,.8); z-index: 2; }
+  .arch img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; filter: saturate(.85) brightness(.62) contrast(1.1); }
+  .arch::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,26,13,.15) 0%, rgba(6,26,13,.15) 45%, rgba(6,26,13,.8) 100%); }
+  #tree { left: 640px; top: 340px; z-index: 3; }
+
+  .joyeux { left: 110px; top: 470px; font-family: 'FR'; font-style: italic; font-weight: 400; font-size: 330px; line-height: .9; letter-spacing: -.03em; color: var(--cream); z-index: 6; text-shadow: 0 10px 50px rgba(0,0,0,.5); }
+  .noel { right: 90px; top: 1010px; font-family: 'FR'; font-weight: 600; font-size: 450px; line-height: .9; letter-spacing: -.04em; color: var(--amber); z-index: 6; text-shadow: 0 10px 60px rgba(0,0,0,.55); font-variation-settings: 'opsz' 144; }
+  .date { right: 120px; top: 380px; z-index: 6; padding: 16px 34px; border: 2.5px solid var(--amber); border-radius: 999px; font-size: 30px; font-weight: 600; letter-spacing: .26em; color: var(--amber); background: rgba(6,26,13,.5); backdrop-filter: blur(6px); }
+
+  .msg { left: 0; right: 0; top: 1500px; text-align: center; z-index: 5; font-family: 'FR'; font-style: italic; font-size: 82px; line-height: 1.12; letter-spacing: -.01em; }
+  .msg b { font-weight: 600; color: var(--amber); }
+  .tags { left: 0; right: 0; top: 1722px; display: flex; justify-content: center; gap: 16px; z-index: 5; font-size: 26px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  .tags span { padding: 10px 26px; border: 2px solid rgba(244,236,218,.35); border-radius: 999px; }
+  .tags span:nth-child(2) { background: var(--oil); border-color: var(--oil); }
+  .foot { left: 0; right: 0; top: 1850px; text-align: center; z-index: 5; font-size: 34px; letter-spacing: .12em; color: rgba(244,236,218,.85); }
+  .foot b { color: var(--amber); font-weight: 600; }
+</style>
+</head>
+<body>
+  <svg class="abs" style="left:0;top:0" width="2000" height="2000" viewBox="0 0 2000 2000" id="bg"></svg>
+
+  <div class="abs top"><img src="../src/assets/emblem.png" alt="" /><span>SOCOOCA PK · Koukoué</span></div>
+
+  <div class="abs arch"><img src="../src/assets/photo-5.jpg" alt="" /></div>
+  <svg class="abs" width="720" height="1080" viewBox="0 0 720 1080" id="tree"></svg>
+
+  <div class="abs joyeux">Joyeux</div>
+  <div class="abs noel">Noël</div>
+  <div class="abs date">25 · 12 · 2026</div>
+
+  <div class="abs msg">Cultivons <b>ensemble</b>,<br>innovons pour <b>demain</b>.</div>
+  <div class="abs tags"><span>Huile rouge B-OIL</span><span>Cacao &amp; palmier</span><span>Innovation</span></div>
+  <div class="abs foot"><b>socoocapk.org</b> &nbsp;·&nbsp; WhatsApp +237 678 607 540</div>
+
+<script>
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
+
+  /* ── Sapin en lumières : guirlande en zigzag + nœuds (circuit) ── */
+  const tree = document.getElementById('tree');
+  const defs = el('defs', {}, tree);
+  const f = el('filter', { id: 'g', x: '-50%', y: '-50%', width: '200%', height: '200%' }, defs);
+  el('feGaussianBlur', { stdDeviation: 7, result: 'b' }, f);
+  const m = el('feMerge', {}, f); el('feMergeNode', { in: 'b' }, m); el('feMergeNode', { in: 'SourceGraphic' }, m);
+  const rg = el('radialGradient', { id: 'halo' }, defs); el('stop', { offset: 0, 'stop-color': '#ffe08a', 'stop-opacity': .95 }, rg); el('stop', { offset: 1, 'stop-color': '#ffe08a', 'stop-opacity': 0 }, rg);
+
+  const cx = 360, apex = 250;
+  const garland = el('g', { fill: 'none', stroke: '#ffd98a', 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', filter: 'url(#g)' }, tree);
+  const tiers = [0, 1, 2, 3].map((k) => ({ top: apex + k * 140, bot: apex + k * 140 + 215, w: 105 + k * 52 }));
+  tiers.forEach((t) => el('path', { d: `M ${cx} ${t.top} L ${cx + t.w} ${t.bot} H ${cx - t.w} Z` }, garland));
+  const trunkTop = tiers[3].bot;
+  el('path', { d: `M ${cx - 34} ${trunkTop} V ${trunkTop + 72} H ${cx + 34} V ${trunkTop}` }, garland);
+  // guirlande en zigzag reliant les angles des étages
+  let z = `M ${cx} ${apex + 40}`;
+  tiers.forEach((t, i) => { z += ` L ${cx + (i % 2 ? -1 : 1) * t.w} ${t.bot}`; });
+  el('path', { d: z, 'stroke-width': 3.5, opacity: .8, 'stroke-dasharray': '2 14' }, garland);
+  // nœuds lumineux (traçabilité / innovation)
+  const nodes = [];
+  tiers.forEach((t, i) => { nodes.push([cx + t.w, t.bot, 1], [cx - t.w, t.bot, 0]); nodes.push([cx + (i % 2 ? -1 : 1) * t.w * .42, t.top + (t.bot - t.top) * .55, 0]); });
+  nodes.push([cx, trunkTop + 36, 0]);
+  nodes.forEach(([x, y, big], i) => {
+    el('circle', { cx: x, cy: y, r: 46, fill: 'url(#halo)' }, tree);
+    el('circle', { cx: x, cy: y, r: big ? 14 : 10, fill: i % 4 === 0 ? '#ff7a4d' : '#fff1c4' }, tree);
+  });
+
+  // étoile
+  const star = (c, y, R, r) => { let s = ''; for (let i = 0; i < 10; i++) { const a = Math.PI / 5 * i - Math.PI / 2, rad = i % 2 ? r : R; s += (i ? 'L' : 'M') + (c + Math.cos(a) * rad).toFixed(1) + ' ' + (y + Math.sin(a) * rad).toFixed(1); } return s + 'Z'; };
+  el('circle', { cx, cy: apex - 50, r: 150, fill: 'url(#halo)' }, tree);
+  el('path', { d: star(cx, apex - 50, 74, 32), fill: '#ffd98a', stroke: '#fff6d6', 'stroke-width': 6, 'stroke-linejoin': 'round', filter: 'url(#g)' }, tree);
+
+  /* ── Fond : traces de circuit + particules lumineuses ── */
+  const bg = document.getElementById('bg');
+  const trace = (pts, c, o = .28) => { el('polyline', { points: pts.map((p) => p.join(',')).join(' '), fill: 'none', stroke: c, 'stroke-width': 4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: o }, bg); const [x, y] = pts[pts.length - 1]; el('circle', { cx: x, cy: y, r: 10, fill: 'none', stroke: c, 'stroke-width': 4, opacity: o + .1 }, bg); };
+  trace([[60, 700], [60, 520], [180, 400], [420, 400]], '#f1b24a');
+  trace([[60, 1500], [60, 1700], [200, 1800], [420, 1800]], '#f1b24a', .22);
+  trace([[1940, 800], [1940, 1000], [1840, 1100]], '#f1b24a');
+  trace([[1940, 1500], [1940, 1650], [1800, 1760], [1600, 1760]], '#f1b24a', .22);
+  trace([[480, 260], [480, 180], [600, 140], [880, 140]], '#3f9a63', .4);
+  trace([[1520, 260], [1520, 180], [1400, 140], [1120, 140]], '#3f9a63', .4);
+  let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 90; i++) {
+    const x = rnd() * 2000, y = rnd() * 2000;
+    if (x > 560 && x < 1440 && y > 300 && y < 1460) continue;
+    const r = 2 + rnd() * 5;
+    el('circle', { cx: x, cy: y, r: r * 3, fill: 'url(#halo)', opacity: .35 }, bg);
+    el('circle', { cx: x, cy: y, r, fill: rnd() > .8 ? '#ff7a4d' : '#ffe9a8', opacity: .55 + rnd() * .4 }, bg);
+  }
+  const d2 = el('defs', {}, bg); const g2 = el('radialGradient', { id: 'halo' }, d2); el('stop', { offset: 0, 'stop-color': '#ffe08a', 'stop-opacity': .9 }, g2); el('stop', { offset: 1, 'stop-color': '#ffe08a', 'stop-opacity': 0 }, g2);
+</script>
+</body>
+</html>
