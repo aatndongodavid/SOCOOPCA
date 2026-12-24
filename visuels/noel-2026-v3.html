@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>Joyeux Noël 2026 – SOCOOCA PK (v3, épuré)</title>
+<style>
+  @font-face { font-family: 'ISW'; src: url('../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wdth-normal.woff2'); font-weight: 400 700; font-stretch: 75% 100%; }
+  @font-face { font-family: 'IS'; src: url('../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2'); font-weight: 400 700; }
+  :root { --red: #a80f12; --red2: #c8191c; --ink: #1c1412; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 2400px; }
+  body { position: relative; overflow: hidden; font-family: 'IS', sans-serif; color: var(--ink);
+    background: radial-gradient(80% 50% at 50% 30%, #fffdfb 0%, #f8f2ee 60%, #f3ebe6 100%); }
+  .abs { position: absolute; }
+
+  .merry { left: 0; right: 0; top: 215px; display: flex; justify-content: center; align-items: center; gap: 44px; font-size: 54px; letter-spacing: .6em; text-indent: .6em; font-weight: 400; }
+  .merry i { display: block; width: 190px; height: 2px; background: rgba(28,20,18,.3); }
+  .title { left: 0; right: 0; top: 290px; text-align: center; font-family: 'ISW'; font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 700; font-size: 620px; line-height: 1; letter-spacing: -.02em; color: var(--red);
+    transform: scale(1.04, 1.12); transform-origin: 50% 30%; height: 640px; }
+  .hat { left: 70px; top: 255px; overflow: visible; }
+  .wish { left: 0; right: 0; top: 892px; text-align: center; font-size: 36px; letter-spacing: .34em; text-transform: uppercase; line-height: 1.7; font-weight: 400; }
+  .wish b { font-weight: 600; color: var(--red); }
+
+  .scene { left: 0; top: 1050px; }
+  .pill { left: 50%; bottom: 44px; transform: translateX(-50%); display: flex; align-items: center; gap: 20px; padding: 26px 62px; border: 3px solid #a8272a; border-radius: 999px; font-size: 32px; letter-spacing: .28em; text-transform: uppercase; color: #a8272a; white-space: nowrap; background: rgba(255,255,255,.4); }
+  .pill svg { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+  <div class="abs merry"><i></i>JOYEUX<i></i></div>
+  <div class="abs title">Noël</div>
+
+  <!-- Bonnet posé sur le N -->
+  <svg class="abs hat" width="420" height="330" viewBox="0 0 420 330" style="overflow:visible">
+    <defs>
+      <linearGradient id="hr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4161b"/><stop offset="1" stop-color="#8e0c10"/></linearGradient>
+      <radialGradient id="pom" cx=".4" cy=".35"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6dedb"/></radialGradient>
+      <filter id="fur"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+      <filter id="hs" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="6" dy="14" stdDeviation="12" flood-color="#5a0508" flood-opacity=".35"/></filter>
+    </defs>
+    <g transform="rotate(-8 210 170)" filter="url(#hs)">
+      <path d="M70 215 C70 110 140 40 250 34 C300 32 340 60 372 100 C340 106 316 112 300 130 C230 140 150 160 70 215Z" fill="url(#hr)"/>
+      <path d="M110 190 C140 110 200 70 260 56" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="10" stroke-linecap="round"/>
+      <rect x="40" y="170" width="300" height="96" rx="48" fill="#fff" filter="url(#fur)"/>
+      <circle cx="82" cy="262" r="46" fill="url(#pom)" filter="url(#fur)" transform="translate(-4 -8)"/>
+    </g>
+  </svg>
+
+  <div class="abs wish">Joie, paix et amour<br>de la part de <b>SOCOOCA PK</b><br><span style="font-size:30px;letter-spacing:.26em;opacity:.75">Cultivons ensemble, innovons pour demain</span></div>
+
+  <svg class="abs scene" width="1600" height="1350" viewBox="0 0 1600 1350" id="scene"></svg>
+
+  <div class="abs pill">socoocapk.org <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></div>
+
+<script>
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a = {}, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
+  const svg = document.getElementById('scene');
+  const defs = el('defs', {}, svg);
+  const lg = (id, stops, x2 = 0, y2 = 1) => { const g = el('linearGradient', { id, x1: 0, y1: 0, x2, y2 }, defs); stops.forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, g)); };
+  const rgd = (id, stops, cx = .35, cy = .3) => { const g = el('radialGradient', { id, cx, cy, r: .75 }, defs); stops.forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, g)); };
+  lg('tree', [[0, '#1f4a2f'], [1, '#0d2a1a']]); lg('tree2', [[0, '#2a5c3a'], [1, '#123423']]);
+  rgd('bauble', [[0, '#ff6a63'], [.45, '#d0161b'], [1, '#6e0509']]);
+  lg('gold1', [[0, '#f3d98a'], [1, '#b88a2c']], 1, 1); lg('gold2', [[0, '#d9b559'], [1, '#8e6a1c']], 1, 1);
+  lg('redbox', [[0, '#e0262a'], [1, '#9a0c10']], 1, 1); lg('redbox2', [[0, '#bf1519'], [1, '#780609']], 1, 1);
+  lg('whitebox', [[0, '#ffffff'], [1, '#e4dad5']], 1, 1);
+  rgd('arch', [[0, '#ece3de'], [1, '#f6f0ec']], .5, .5);
+  const sh = el('filter', { id: 'ds', x: '-30%', y: '-20%', width: '160%', height: '160%' }, defs);
+  el('feDropShadow', { dx: 0, dy: 16, stdDeviation: 14, 'flood-color': '#3a1a14', 'flood-opacity': .22 }, sh);
+  const blur = el('filter', { id: 'bl' }, defs); el('feGaussianBlur', { stdDeviation: 18 }, blur);
+  const gl = el('radialGradient', { id: 'lt' }, defs); el('stop', { offset: 0, 'stop-color': '#fff0b0', 'stop-opacity': 1 }, gl); el('stop', { offset: 1, 'stop-color': '#ffd870', 'stop-opacity': 0 }, gl);
+
+  const cx = 800;
+  // Cercle en arrière-plan
+  el('circle', { cx, cy: 640, r: 560, fill: 'url(#arch)' }, svg);
+
+  // Étincelles rouges
+  const spark = (x, y, s) => el('path', { d: `M${x} ${y - s} Q${x + s * .12} ${y - s * .12} ${x + s} ${y} Q${x + s * .12} ${y + s * .12} ${x} ${y + s} Q${x - s * .12} ${y + s * .12} ${x - s} ${y} Q${x - s * .12} ${y - s * .12} ${x} ${y - s}Z`, fill: '#a82226' }, svg);
+  spark(330, 640, 34); spark(1290, 560, 22); spark(300, 960, 18); spark(1230, 260, 18);
+
+  // Sol enneigé (derrière)
+  el('ellipse', { cx, cy: 1130, rx: 900, ry: 120, fill: '#fff', opacity: .0 }, svg);
+
+  // ───── Sapin ─────
+  const treeG = el('g', { filter: 'url(#ds)' }, svg);
+  const tiers = [
+    { top: 210, bot: 520, w: 250 }, { top: 380, bot: 700, w: 340 }, { top: 560, bot: 880, w: 440 }, { top: 740, bot: 1040, w: 540 },
+  ];
+  tiers.forEach((t, k) => {
+    // bord irrégulier façon branches
+    const n = 11; let right = '', left = '';
+    for (let i = 0; i <= n; i++) {
+      const u = i / n, y = t.top + (t.bot - t.top) * u, w = t.w * u;
+      const jag = (i % 2 ? .86 : 1.04);
+      right += ` L ${cx + w * jag} ${y + (i % 2 ? -14 : 8)}`;
+    }
+    for (let i = n; i >= 0; i--) {
+      const u = i / n, y = t.top + (t.bot - t.top) * u, w = t.w * u;
+      const jag = (i % 2 ? .86 : 1.04);
+      left += ` L ${cx - w * jag} ${y + (i % 2 ? -14 : 8)}`;
+    }
+    el('path', { d: `M ${cx} ${t.top} ${right} L ${cx + t.w * .55} ${t.bot + 18} Q ${cx} ${t.bot + 60} ${cx - t.w * .55} ${t.bot + 18} ${left} Z`, fill: k % 2 ? 'url(#tree2)' : 'url(#tree)', stroke: '#0a2315', 'stroke-width': 3, 'stroke-linejoin': 'round' }, treeG);
+    // aiguilles : traits clairs
+    for (let i = 0; i < 34; i++) {
+      const u = .12 + Math.random() * .8, y = t.top + (t.bot - t.top) * u, w = t.w * u * (Math.random() * 1.6 - .8);
+      el('path', { d: `M ${cx + w} ${y} l ${(Math.random() - .5) * 40} ${14 + Math.random() * 22}`, stroke: 'rgba(120,190,130,.28)', 'stroke-width': 3, 'stroke-linecap': 'round' }, treeG);
+    }
+    // neige sur les bords
+    const snow = el('g', { fill: '#fff', opacity: .92 }, treeG);
+    for (let i = 3; i <= n; i += 2) {
+      const u = i / n, y = t.top + (t.bot - t.top) * u - 8, w = t.w * u;
+      [1, -1].forEach((s) => el('ellipse', { cx: cx + s * w * .82, cy: y + 10, rx: 28 + Math.random() * 20, ry: 9, transform: `rotate(${s * -14} ${cx + s * w * .82} ${y})` }, snow));
+    }
+  });
+  // tronc
+  el('rect', { x: cx - 44, y: 1030, width: 88, height: 70, fill: '#4a2a1a', rx: 6 }, svg);
+
+  // Guirlande lumineuse
+  const pts = [];
+  tiers.forEach((t) => { for (let i = 0; i < 6; i++) { const u = .25 + i * .13, y = t.top + (t.bot - t.top) * u; pts.push([cx + (i % 2 ? -1 : 1) * t.w * u * .78 * (.4 + Math.random() * .5), y]); } });
+  pts.forEach(([x, y]) => { el('circle', { cx: x, cy: y, r: 30, fill: 'url(#lt)', opacity: .8 }, svg); el('circle', { cx: x, cy: y, r: 6, fill: '#fff6cf' }, svg); });
+
+  // Boules rouges (gouttes d'huile en clin d'œil)
+  const bauble = (x, y, r) => { el('line', { x1: x, y1: y - r, x2: x, y2: y - r - 14, stroke: '#c9a24a', 'stroke-width': 3 }, svg); el('rect', { x: x - 8, y: y - r - 20, width: 16, height: 10, rx: 3, fill: '#c9a24a' }, svg); el('circle', { cx: x, cy: y, r, fill: 'url(#bauble)' }, svg); el('ellipse', { cx: x - r * .35, cy: y - r * .4, rx: r * .22, ry: r * .13, fill: 'rgba(255,255,255,.75)', transform: `rotate(-30 ${x - r * .35} ${y - r * .4})` }, svg); };
+  [[760, 430, 34], [878, 560, 30], [700, 640, 36], [920, 760, 38], [640, 820, 32], [790, 880, 34], [1000, 900, 30], [560, 980, 36], [880, 1000, 28], [1060, 990, 32], [730, 520, 26]].forEach(([x, y, r]) => bauble(x, y, r));
+
+  // Étoile dorée (facettes)
+  const sx = cx, sy = 150;
+  const starPts = (R, r) => Array.from({ length: 10 }, (_, i) => { const a = Math.PI / 5 * i - Math.PI / 2, rad = i % 2 ? r : R; return [sx + Math.cos(a) * rad, sy + Math.sin(a) * rad]; });
+  const sp = starPts(104, 40);
+  for (let i = 0; i < 10; i += 2) {
+    const tip = sp[i], l = sp[(i + 9) % 10], r = sp[(i + 1) % 10];
+    el('path', { d: `M${sx} ${sy} L${l[0]} ${l[1]} L${tip[0]} ${tip[1]}Z`, fill: 'url(#gold1)' }, svg);
+    el('path', { d: `M${sx} ${sy} L${tip[0]} ${tip[1]} L${r[0]} ${r[1]}Z`, fill: 'url(#gold2)' }, svg);
+  }
+  el('circle', { cx: sx, cy: sy, r: 150, fill: 'url(#lt)', opacity: .5 }, svg);
+
+  // Neige au sol
+  const ground = el('g', {}, svg);
+  el('path', { d: 'M0 1130 Q200 1085 420 1110 T820 1100 T1220 1105 T1600 1095 V1350 H0Z', fill: '#fff' }, ground);
+  el('path', { d: 'M0 1170 Q300 1140 640 1160 T1300 1150 T1600 1160 V1350 H0Z', fill: '#fbf7f4' }, ground);
+
+  // Cadeaux
+  const gift = (x, y, w, h, body, rib, ribbonCol, bow) => {
+    const g = el('g', { filter: 'url(#ds)' }, svg);
+    el('rect', { x, y, width: w, height: h, rx: 6, fill: body }, g);
+    el('rect', { x: x + w * .44, y, width: w * .12, height: h, fill: ribbonCol }, g);
+    el('rect', { x, y: y + h * .08, width: w, height: h * .14, fill: 'rgba(0,0,0,.08)' }, g);
+    if (bow) {
+      const bx = x + w / 2, by = y;
+      el('path', { d: `M${bx} ${by} C${bx - w * .3} ${by - h * .35} ${bx - w * .34} ${by - h * .02} ${bx} ${by}Z`, fill: ribbonCol, stroke: 'rgba(0,0,0,.15)' }, g);
+      el('path', { d: `M${bx} ${by} C${bx + w * .3} ${by - h * .35} ${bx + w * .34} ${by - h * .02} ${bx} ${by}Z`, fill: ribbonCol, stroke: 'rgba(0,0,0,.15)' }, g);
+      el('circle', { cx: bx, cy: by - 4, r: w * .06, fill: ribbonCol, stroke: 'rgba(0,0,0,.2)' }, g);
+    }
+  };
+  gift(330, 960, 340, 230, 'url(#redbox)', '', '#e9494a', true);
+  gift(700, 1020, 270, 180, 'url(#whitebox)', '', '#b3161b', true);
+  gift(990, 970, 280, 240, 'url(#whitebox)', '', '#b3161b', true);
+  gift(960, 1080, 150, 120, 'url(#redbox2)', '', '#e9494a', true);
+</script>
+</body>
+</html>
