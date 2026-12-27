@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- Deux versions : ouvrir …-photo.html (récolte) ou …-photo.html#pepiniere. Format 1080×1350. -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bon début de semaine – SOCOOCA PK</title>
+<style>
+@font-face { font-family: IS; src: url(../node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2); font-weight: 400 700; }
+:root { --lime: #c3ee5a; --amber: #ffc648; --ink: #0d1a0e; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { position: relative; font-family: IS, sans-serif; color: #fff; background: #0d120a; }
+.abs, body > * { position: absolute; }
+.fond { inset: 0; width: 100%; height: 100%; }
+.voile { inset: 0; }
+.cercles { inset: 0; }
+h1 { font-weight: 600; letter-spacing: -.045em; line-height: .96; white-space: nowrap; }
+h1 em { font-style: normal; color: var(--accent); }
+.logo { display: flex; align-items: center; gap: 16px; top: 64px; left: 72px; }
+.logo img { width: 78px; height: 78px; border-radius: 50%; background: #fff; padding: 3px; }
+.logo b { font-size: 29px; font-weight: 700; letter-spacing: -.01em; display: block; line-height: 1.1; }
+.logo span { font-size: 18px; opacity: .92; }
+.verre { border-radius: 30px; border: 1.5px solid rgba(255,255,255,.42); background: linear-gradient(140deg, rgba(20,34,16,.50), rgba(20,34,16,.30)); backdrop-filter: blur(18px) saturate(1.25); box-shadow: 0 30px 60px -24px rgba(0,0,0,.6); }
+.pied { left: 72px; right: 72px; bottom: 60px; display: flex; align-items: center; justify-content: space-between; }
+.pill { height: 62px; padding: 0 30px; border-radius: 40px; display: inline-flex; align-items: center; gap: 12px; font-size: 25px; font-weight: 600; }
+.pill.plein { background: var(--accent); color: var(--ink); }
+.pill svg { width: 28px; height: 28px; }
+.tel { display: inline-flex; align-items: center; gap: 12px; font-size: 27px; font-weight: 600; }
+.tel svg { width: 34px; height: 34px; }
+
+/* A · récolte */
+.a { --accent: var(--lime); }
+.a .voile { background: linear-gradient(180deg, rgba(20,16,4,.30) 0%, rgba(20,16,4,.10) 40%, transparent 70%, rgba(10,12,6,.35) 82%, rgba(10,12,6,.95) 93%, #0a0c06 100%), linear-gradient(100deg, rgba(18,20,4,.62), rgba(18,20,4,.30) 45%, transparent 75%); }
+.a h1 { left: 68px; top: 236px; font-size: 158px; }
+.a .fleche { left: 72px; top: 176px; }
+.a .verre { left: 72px; top: 800px; width: 372px; padding: 32px 32px 34px; }
+.a .verre p { font-size: 34px; line-height: 1.22; font-weight: 500; letter-spacing: -.015em; }
+.a .ico { width: 62px; height: 62px; border-radius: 17px; background: var(--lime); display: grid; place-items: center; margin-bottom: 24px; }
+.a .f1 { width: 640px; left: -258px; top: 455px; }
+.a .f2 { width: 330px; right: 20px; top: 40px; }
+.a .f3 { width: 230px; left: 300px; top: 590px; transform: rotate(-35deg); }
+
+/* B · pépinière */
+.b { --accent: var(--amber); }
+.b .voile { background: linear-gradient(180deg, rgba(24,18,4,.42) 0%, transparent 26%, transparent 62%, rgba(8,14,6,.72) 86%, rgba(8,14,6,.96) 100%); }
+.b .verre { left: 72px; top: 440px; width: 712px; padding: 50px 52px 52px; }
+.b h1 { font-size: 118px; }
+.b hr { border: 0; height: 1.5px; background: rgba(255,255,255,.55); margin: 38px 0 32px; }
+.b .verre p { font-size: 38px; line-height: 1.24; font-weight: 500; letter-spacing: -.015em; }
+.b .f1 { width: 700px; right: -330px; top: 620px; transform: rotate(-30deg); }
+.b .f2 { width: 330px; left: 640px; top: 235px; }
+.b .f3 { width: 220px; left: 30px; top: 960px; }
+</style>
+</head>
+<body>
+<script>
+const B = location.hash === '#pepiniere';
+document.body.className = B ? 'b' : 'a';
+const C = 'calques-semaine/';
+const wa = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.6.800-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.3-.4.700-1.300a.5.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.800 11.800 0 0 0 4.500 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.800-1.200 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.5-.3Z"/></svg>';
+const f = (n, c) => `<img class="${c}" src="${C}feuille-${n}.webp" alt="">`;
+const cercles = (x, y, rs) => `<svg class="cercles" viewBox="0 0 1080 1350" fill="none" stroke="#fff" stroke-width="1.3">${rs.map((r, i) => `<circle cx="${x}" cy="${y}" r="${r}" opacity="${.55 - i * .13}"/>`).join('')}</svg>`;
+const logo = '<div class="logo"><img src="../src/assets/emblem.png" alt=""><div><b>SOCOOCA PK</b><span>Koukoué, Cameroun</span></div></div>';
+const pied = `<div class="pied"><span class="pill plein">socoocapk.org</span><span class="tel">${wa}+237 678 607 540</span></div>`;
+const titre = '<h1>Bon début<br><em>de semaine</em></h1>';
+document.body.insertAdjacentHTML('beforeend', B ? `
+  <img class="fond" src="${C}fond-pepiniere.jpg" alt=""><div class="voile"></div>
+  ${cercles(420, 640, [470, 640, 830])}
+  ${f('moyenne', 'f2')}
+  <div class="verre">${titre}<hr><p>Ce que nous plantons lundi,<br>nous le récolterons ensemble.</p></div>
+  ${f('petite', 'f3')}${f('grande', 'f1')}${logo}${pied}` : `
+  <img class="fond" src="${C}fond-recolte.jpg" alt=""><div class="voile"></div>
+  ${cercles(735, 860, [350, 520, 720])}
+  ${titre}
+  ${f('moyenne', 'f2')}${f('grande', 'f1')}
+  <div class="verre"><div class="ico"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0d1a0e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9M12 13c0-4 2.500-7 8-7 0 5-3 7.500-8 7.500M12 16c0-3-2.200-5.500-8-5.500C4 14.500 7 16.500 12 16.500"/></svg></div><p>Une belle récolte commence toujours par un lundi courageux.</p></div>
+  ${f('petite', 'f3')}${logo}${pied}`);
+</script>
+</body>
+</html>
